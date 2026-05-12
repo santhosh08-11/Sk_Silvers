@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-11T15:27:37 IST" name="Default suite" finished-at="2026-05-11T15:28:45 IST" duration-ms="68692">
+    <groups>
+    </groups>
+    <test started-at="2026-05-11T15:27:37 IST" name="Default test" finished-at="2026-05-11T15:28:45 IST" duration-ms="68692">
+      <class name="Rohil.Task3.task3">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:27:37 IST" name="Launch" finished-at="2026-05-11T15:27:45 IST" duration-ms="8244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="first()[pri:1, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:27:45 IST" name="first" finished-at="2026-05-11T15:27:54 IST" duration-ms="9371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first -->
+        <test-method signature="second()[pri:2, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:27:55 IST" name="second" finished-at="2026-05-11T15:28:06 IST" duration-ms="11438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second -->
+        <test-method signature="third()[pri:3, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:06 IST" name="third" finished-at="2026-05-11T15:28:09 IST" duration-ms="2397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third -->
+        <test-method signature="fourth()[pri:4, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:09 IST" name="fourth" finished-at="2026-05-11T15:28:12 IST" duration-ms="3387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth -->
+        <test-method signature="fifth()[pri:5, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:12 IST" name="fifth" finished-at="2026-05-11T15:28:15 IST" duration-ms="3189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth -->
+        <test-method signature="sixth()[pri:6, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:15 IST" name="sixth" finished-at="2026-05-11T15:28:22 IST" duration-ms="6415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sixth -->
+        <test-method signature="seven()[pri:7, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:22 IST" name="seven" finished-at="2026-05-11T15:28:32 IST" duration-ms="10137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- seven -->
+        <test-method signature="eight()[pri:8, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:32 IST" name="eight" finished-at="2026-05-11T15:28:34 IST" duration-ms="2174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- eight -->
+        <test-method signature="nine()[pri:9, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:34 IST" name="nine" finished-at="2026-05-11T15:28:37 IST" duration-ms="2961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nine -->
+        <test-method signature="ten()[pri:10, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:37 IST" name="ten" finished-at="2026-05-11T15:28:45 IST" duration-ms="7507" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <span class="slider" style="font-family: Poppins, sans-serif;"></span> is not clickable at point (255, 261). Other element would receive the click: <a class="nav-active" href="/contact" id="nav..." style="font-family: Poppins, sans-serif;">Contact</a>
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.38.0', revision: '6b412e825c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d7cdb55ca47718b8d5c084e46f46b3c7, clickElement {id=f.F94469C5C378362BD6A37859E352CF79.d.CB27FAD712DB5EEE66800E7927767D9B.e.997}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52973}, goog:processID: 29868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52973/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d7cdb55ca47718b8d5c084e46f46b3c7)] -> xpath: //span[@class='slider']]
+Session ID: d7cdb55ca47718b8d5c084e46f46b3c7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <span class="slider" style="font-family: Poppins, sans-serif;"></span> is not clickable at point (255, 261). Other element would receive the click: <a class="nav-active" href="/contact" id="nav..." style="font-family: Poppins, sans-serif;">Contact</a>
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.38.0', revision: '6b412e825c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d7cdb55ca47718b8d5c084e46f46b3c7, clickElement {id=f.F94469C5C378362BD6A37859E352CF79.d.CB27FAD712DB5EEE66800E7927767D9B.e.997}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52973}, goog:processID: 29868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52973/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d7cdb55ca47718b8d5c084e46f46b3c7)] -> xpath: //span[@class='slider']]
+Session ID: d7cdb55ca47718b8d5c084e46f46b3c7
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at Rohil.Task3.task3.ten(task3.java:180)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ten -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Rohil.Task3.task3@5852c06f]" started-at="2026-05-11T15:28:45 IST" name="quit" finished-at="2026-05-11T15:28:45 IST" duration-ms="663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Rohil.Task3.task3 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
